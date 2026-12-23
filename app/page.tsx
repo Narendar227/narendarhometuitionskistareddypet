@@ -1,37 +1,25 @@
-import { Navbar } from '@/components/site/navbar'
-import { Hero } from '@/components/site/hero'
-import { About } from '@/components/site/about'
+import type { Metadata } from 'next'
+import { PageShell } from '@/components/site/page-shell'
+import { PageHero } from '@/components/site/page-hero'
 import { WhyChooseUs } from '@/components/site/why-choose-us'
-import { Services } from '@/components/site/services'
-import { Curriculum } from '@/components/site/curriculum'
-import { Areas } from '@/components/site/areas'
-import { HowItWorks } from '@/components/site/how-it-works'
-import { Testimonials } from '@/components/site/testimonials'
-import { Contact } from '@/components/site/contact'
-import { Faq } from '@/components/site/faq'
-import { MapSection } from '@/components/site/map-section'
-import { Footer } from '@/components/site/footer'
-import { FloatingButtons } from '@/components/site/floating-buttons'
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: 'Why Choose Home Tutors in Kistareddypet',
+  alternates: { canonical: '/why-choose-us' },
+  description:
+    'Discover why parents trust Narendar Home Tuitions — experienced verified tutors, one-to-one learning, flexible timings and affordable fees.',
+}
+
+export default function WhyChooseUsPage() {
   return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <WhyChooseUs />
-        <Services />
-        <Curriculum />
-        <Areas />
-        <HowItWorks />
-        <Testimonials />
-        <Faq />
-        <Contact />
-        <MapSection />
-      </main>
-      <Footer />
-      <FloatingButtons />
-    </>
+    <PageShell>
+      <PageHero
+        eyebrow="Why Choose Us"
+        title="Why parents trust Narendar Home Tuitions"
+        description="We combine great tutors with a proven learning system designed to deliver real, measurable results."
+        breadcrumbItems={[{ label: 'Why Choose Us' }]}
+      />
+      <WhyChooseUs />
+    </PageShell>
   )
 }

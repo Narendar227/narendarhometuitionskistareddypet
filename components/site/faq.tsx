@@ -8,14 +8,14 @@ import { SectionHeading } from './section-heading'
 import { NEARBY_ENQUIRY_AREAS, PHONE_DISPLAY } from './site-data'
 
 const FAQS = [
-  { q: 'How can I find a home tutor in Kistareddypet or Hitech City?', a: 'Share the student’s class, board, subjects and preferred location through our Join as Parent form, by phone or on WhatsApp. We review the requirement and confirm tutor availability in Kistareddypet, Hitech City or nearby.' },
+  { q: 'How can I find a home tutor in Kistareddypet or Hitech City?', a: 'Share the student’s class, board, subjects and preferred location through our Join as Parent form or on WhatsApp. We review the requirement and confirm tutor availability in Kistareddypet, Hitech City or nearby.' },
   { q: 'Which classes and subjects are covered?', a: 'We support school classes with commonly requested subjects including Mathematics, Science, English, Social Studies and languages. Availability depends on the specific requirement.' },
   { q: 'Do you support CBSE, ICSE and Telangana State Board?', a: 'Yes. We help families seeking home tuition in Kistareddypet and Hitech City for CBSE, ICSE and State Board students, matching each request with relevant subject and curriculum experience.' },
   { q: 'Do you have Mathematics and Science home tutors in Kistareddypet?', a: 'Yes. Mathematics and Science are among our most requested subjects. Tell us the class and board so we can recommend an experienced home tutor.' },
   { q: 'Which areas do you cover?', a: `Kistareddypet is our primary service area. Families in nearby localities such as ${NEARBY_ENQUIRY_AREAS.join(', ')} can enquire; we confirm availability for each address before arranging a tutor.` },
   { q: 'How does the tutor-matching process work?', a: 'We first understand the student’s learning goals, subjects, board, schedule and location. We then share an appropriate tutor profile before classes begin.' },
   { q: 'Can I register as a home tutor in Kistareddypet?', a: 'Yes. Use the Join as Tutor form to share your qualifications, experience, subjects and preferred teaching areas. Our team contacts shortlisted tutors.' },
-  { q: 'How do I contact Narendar Home Tuitions?', a: `Call or WhatsApp us on ${PHONE_DISPLAY}, or use the parent enquiry form. Include a preferred callback time and the student’s tuition requirement.` },
+  { q: 'How do I contact Narendar Home Tuitions?', a: `WhatsApp us on ${PHONE_DISPLAY}, or use the parent enquiry form. Include your preferred timings and the student’s tuition requirement.` },
 ]
 
 function FaqItem({ q, a }: { q: string; a: string }) {
